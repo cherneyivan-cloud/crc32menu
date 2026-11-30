@@ -1,0 +1,7 @@
+# Статическая CRT: EXE работает на чистой Windows без установленных
+# Visual C++ Redistributable — просто копируем папку на другой компьютер.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.i686-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

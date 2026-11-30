@@ -1,0 +1,17 @@
+[package]
+name = "crc32menu"
+version = "1.0.0"
+edition = "2021"
+description = "CRC32 пункт в контекстном меню Windows (без прав администратора)"
+license = "MIT"
+
+[[bin]]
+name = "crc32menu"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
